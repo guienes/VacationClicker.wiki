@@ -1,0 +1,1 @@
+### Para obter dinheiro com o jogo, a ideia é colocar anúncios que passam de tempo em tempo, e alguns “Boosts”, que o jogador pode comprar para conseguir evoluir mais rápido.
