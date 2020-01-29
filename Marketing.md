@@ -1,0 +1,1 @@
+### A ideia inicial para ter o jogo visto, é publicar propagandas dele (sejam videos mostrando o jogou ou apenas noticias, banners, etc..). Para isso seria necessário um investimento de dinheiro pessoal, que ao longo do tempo,  seria recompensado.
